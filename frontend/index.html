@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Pet Feeder</title>
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div>
+          <h1 class="sidebar-title">Smart Pet Feeder</h1>
+          <nav>
+            <ul>
+              <li><a href="#">Dashboard</a></li>
+              <li><a href="#">Pet Profile</a></li>
+              <li><a href="#">Feeding Schedule</a></li>
+              <li><a href="#">Settings</a></li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <h1>Dashboard</h1>
+          <a href=""><img src="" alt="" /></a>
+        </header>
+
+        <section class="real-time-status">
+          <div class="card type-pet">
+            <p>Pet: <span>Cat</span></p>
+          </div>
+          <div class="card status-device">
+            <p>Status Device: <span>Online</span></p>
+          </div>
+          <div class="card last-feed">
+            <p>Last Feeding: <span>12:00 PM</span></p>
+          </div>
+          <div class="card next-feed">
+            <p>Next Feeding: <span>6:00 PM</span></p>
+          </div>
+        </section>
+
+        <section class="dashboard-control-panel">
+          <div class="statistics">
+            <p>Feeding Statistics</p>
+          </div>
+
+          <div class="quick-actions">
+            <p>Quick Actions</p>
+            <button id="action-control">Feed Now</button>
+          </div>
+        </section>
+
+        <footer></footer>
+      </main>
+    </div>
+  </body>
+</html>
